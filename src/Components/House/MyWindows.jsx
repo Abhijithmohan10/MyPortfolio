@@ -1,0 +1,16 @@
+import useColorTexture from '../useColorTexture'
+
+export default function MyWindows(props)
+{
+    const windowsTextures = useColorTexture('./Textures/WindowBaked.jpg')
+
+    return <>
+        <mesh
+            geometry={props.nodes.WindowsMerge.geometry}
+            position={[4.167, 2.987, 0.095]}
+            rotation={[0, -0.125, 0]}
+        >
+            <meshBasicMaterial map={windowsTextures} map-flipY={false} />
+        </mesh>
+    </>
+}
