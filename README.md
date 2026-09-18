@@ -12,4 +12,4 @@ I made this project with React Three Fiber. I used helpers from Drei. I used GSA
 
 If you notice a bug or if you have any questions, please contact me.
 
-**Go live :** https://maxxiiime.github.io/KameHousePortfolio/
+**Go live :** (https://abhijithmohan10.github.io/MyPortfolio/)
